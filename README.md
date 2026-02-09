@@ -7,6 +7,6 @@ Small Python module with pytest tests, used for a CI exercise.
 ```bash
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
-.venv/bin/pytest -q
+.venv/bin/pytest -q example.py
 ```
 
